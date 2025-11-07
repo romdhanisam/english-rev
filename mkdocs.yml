@@ -1,0 +1,71 @@
+site_name: EnglishNotes
+site_author: Samir Romdhani
+site_url: "https://romdhanisam.github.io/english-rev/"
+repo_url: "https://github.com/romdhanisam/english-rev.git"
+repo_name: "romdhanisam/english-rev"
+docs_dir: docs
+site_dir: public
+
+nav:
+#  - About: index.md
+  - Daily Notes:
+      - Daily: daily_notes.md
+      - Essay: writing/essay.md
+      - CV: writing/cv.md
+#  - New Words: new_words.md
+  - WSE :
+      - Note 13-52-1: practice/13_52_1.md
+      - Note 13-52-2: practice/13_52_2.md
+  - Letter:
+      - practice/letter_52_1.md
+      - practice/letter_52_2.md
+theme:
+  name: material
+  locale: en
+  favicon: https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/materialformkdocs.svg
+  custom_dir: docs/overrides
+  features:
+    - toc.integrate
+    - navigation.tabs
+    - navigation.footer
+
+plugins:
+  - neoteroi.mkdocsoad:
+      use_pymdownx: true
+  - include-markdown
+  - search
+
+markdown_extensions:
+  - admonition
+  - def_list
+  - attr_list
+  - footnotes
+  - neoteroi.timeline
+  - neoteroi.cards
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - md_in_html
+  - tables
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.highlight:
+      anchor_linenums: true
+      linenums: true
+      linenums_style: pymdownx.inline
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+extra_css:
+  - assets/css/extra.css
+  - assets/css/neoteroi-cards.css
+  - assets/css/neoteroi-mkdocs.css
+extra_javascript:
+  - assets/js/extra.js
